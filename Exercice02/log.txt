@@ -1,0 +1,12 @@
+[02:03:21] Connexion à Serveur Web établie.
+[02:03:21] Déconnexion de Serveur Web.
+[02:03:21] Tâche effectuée sur Serveur Web
+[02:03:21] Connexion à Base de données établie.
+[02:03:21] Erreur détectée : RuntimeError : Erreur de traitement
+[02:03:21] Déconnexion de Base de données.
+[02:03:21] Connexion à API  Météo établie.
+[02:03:21] Connexion à API Paiement établie.
+[02:03:21] Tâche effectuée sur API  Météo
+[02:03:21] Tâche effectuée sur API Paiement
+[02:03:21] Déconnexion de API  Météo.
+[02:03:21] Déconnexion de API Paiement.

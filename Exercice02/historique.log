@@ -1,0 +1,6 @@
+[25/12/2026 02:10:55] Début du traitement de operations.csv
+[25/12/2026 02:10:55] Ligne 1 traitée : ZEINEB
+[25/12/2026 02:10:55] Ligne 2 traitée : 16
+[25/12/2026 02:10:55] Ligne 3 ignorée : invalid literal for int() with base 10: 'abc'
+[25/12/2026 02:10:55] Ligne 4 traitée : nehcuo
+[25/12/2026 02:10:55] Fin du traitement
